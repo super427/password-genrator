@@ -1,38 +1,46 @@
-.App {
-  text-align: center;
+*{
+  margin: 0px;
+  padding: 0px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+   background-color: blue;
+   width: 100%;
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.passwordBox{
+  width: 300px;
+  padding: 20px;
+  background-color: antiquewhite;
+  height: 300px;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.passwordIn{
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
-
-.App-link {
-  color: #61dafb;
+.passwordIn input{
+    flex-basis: 80%;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.passwordIn button{
+    flex-basis: 20%;
+    padding: 10px 10px;
+}
+.passLength{
+  padding: 10px 0px;
+  display:flex;
+  justify-content: space-between;
+}
+.passLength label{
+  flex-basis: 80%;
+}
+.passLength input{
+  flex-basis: 20%;
+}
+.btn{
+  width: 100%;
+  padding: 10px 0px;
+  cursor: pointer;
 }
